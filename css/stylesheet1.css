@@ -10,8 +10,8 @@ div{
     width: 300px;
     margin: 0 auto;
     padding: 20px;
-    border: 1px solid #ccc;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border: 2px solid #9cf8b9;
+    box-shadow: 0 0 10px rgba(19, 38, 27, 0.208);
     flex-direction: column;
     display: flex;
     border-radius: 10px;
