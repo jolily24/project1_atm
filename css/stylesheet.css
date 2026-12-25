@@ -63,3 +63,12 @@ label{
 input:focus{
     outline-color: #4CAF50;
 }
+
+p{
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-family: Arial, sans-serif;
+    color:#4CAF50;
+    font-weight: bold;
+}
